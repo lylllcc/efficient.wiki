@@ -1,3 +1,3 @@
 Welcome to the efficient wiki!
-![/sign.gif](asda)
-![sign.gif](asda)
+[1221](/sign.gif)
+[sign.gif](sign.gif)
